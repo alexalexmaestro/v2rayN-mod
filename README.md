@@ -2,7 +2,7 @@
 
 ### A GUI client for Windows, Linux and macOS. Support [Xray](https://github.com/XTLS/Xray-core) and [sing-box](https://github.com/SagerNet/sing-box) and [others](https://github.com/LOVECHEN/v2rayN-mod/wiki/List-of-supported-cores)
 
-> **纯净版 ** \
+> ** 纯净版 ** \
 > 「检查更新」与下载均指向本仓库，并自动跟随上游发布最新**正式版**与**预发布版**。 \
 > Promotion/ad entries removed; update-check & downloads point to this repo; auto-synced with upstream **stable** & **pre-releases**.
 
